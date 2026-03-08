@@ -1,0 +1,11 @@
+# 忽略数据库文件（可选，取决于是否要版本控制数据）
+# study.db
+
+# 忽略编译生成的二进制文件
+study-tracker
+study-tracker.exe
+
+# 忽略临时文件
+*.log
+.DS_Store
+Thumbs.db
